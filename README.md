@@ -1,49 +1,21 @@
-
 # EKOMIMEXOLL
-
 ### Luxury Beyond the Horizon
 
-Welcome to **Ekomimexoll**, a developing yacht sales brand focused on luxury yachts, elegant vessels, and premium marine experiences.
+Ekomimexoll is a developing yacht sales brand focused on luxury yachts, elegant vessels and premium marine experiences.
 
-## About Us
-
-Ekomimexoll is dedicated to developing a modern platform for yacht sales, combining maritime elegance, innovation, comfort, and sophistication.
-
-## Yacht Categories
-
-- Luxury Yachts
-- Motor Yachts
-- Sailing Yachts
-- Sport Yachts
+## Collections
+- Luxury yachts
+- Motor yachts
+- Sailing yachts
+- Sport yachts
 - Catamarans
 - Superyachts
-- Premium Boats
+- Premium boats
 
-## Our Mission
+## Website
+A responsive, static yacht discovery platform with search, category filters, browser-local favorites, detail previews and a yacht-style finder. Images are AI-generated illustrations rather than real listings. Inventory, pricing, specifications and commercial information are not confirmed.
 
-To make yacht discovery and ownership more accessible through a professional, transparent, and customer-focused experience.
+## Publication
+Open index.html locally, or extract the entire ZIP into the root of the ekomimexoll.github.io repository. Keep assets together. Configure GitHub Pages to publish from the main branch and root directory.
 
-## Our Vision
-
-To develop a recognized brand within the luxury yacht and marine industry, emphasizing quality, elegance, and trust.
-
-## Our Values
-
-- Professionalism
-- Quality
-- Integrity
-- Elegance
-- Innovation
-- Customer Satisfaction
-
-## Official Website
-
-https://ekomimexoll.github.io/
-
-## Project Status
-
-The Ekomimexoll digital platform is currently under development. Yacht listings and commercial information will be introduced as they become available.
-
----
-
-**EKOMIMEXOLL — Discover a New Horizon.**
+Planned website: https://ekomimexoll.github.io/
